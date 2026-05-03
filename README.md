@@ -1,12 +1,12 @@
-# 🌌 Cosmic AI Command Center
+# 🌌 Cosmic Command Center
 
-> *"All systems nominal. Neural pathways engaged."*
+> *"All systems nominal. Cosmos pathways engaged."*
 
-A futuristic AI dashboard with cosmic aesthetics — chat with multiple AI models, search the web in real-time, all wrapped in a stunning particle cosmos interface.
+A futuristic cosmic dashboard — chat with language models, search the web in real-time, all wrapped in a stunning particle cosmos interface.
 
 **[🚀 Live Demo](https://cosmic-ai-command.vercel.app)**
 
-![Cosmic AI Command Center](./public/og.png)
+![Cosmic Command Center](./public/og.png)
 
 ---
 
@@ -15,7 +15,7 @@ A futuristic AI dashboard with cosmic aesthetics — chat with multiple AI model
 | Feature | Description |
 |---------|-------------|
 | 🎨 **Cosmic Particle Background** | Animated starfield, nebula flows, and shooting stars rendered on HTML5 Canvas |
-| 🤖 **Multi-Model AI Chat** | Primary: DeepSeek-v4, Fallback: Qwen 3.6 Flash |
+| 🤖 **Multi-Model Chat** | Primary: DeepSeek-v4, Fallback: Qwen 3.6 Flash |
 | 🔍 **Web Search Mode** | Toggle real-time web search via Perplexity with source citations |
 | 🪟 **Glassmorphism UI** | Dark cosmic theme with blur cards, glow effects, and animated borders |
 | 📊 **Live System Metrics** | Neural cores, TOPS, knowledge base, connected nodes |
@@ -33,7 +33,7 @@ A futuristic AI dashboard with cosmic aesthetics — chat with multiple AI model
 | **Styling** | [Tailwind CSS v4](https://tailwindcss.com/) |
 | **Background** | Vanilla Canvas 2D (custom particle engine) |
 | **Icons** | [Lucide React](https://lucide.dev/) |
-| **AI APIs** | DeepSeek, Qwen (Aliyun), Perplexity |
+| **LLM APIs** | DeepSeek, Qwen (Aliyun), Perplexity |
 | **Deployment** | [Vercel](https://vercel.com/) |
 | **Font** | Geist (by Vercel) |
 
@@ -65,7 +65,7 @@ Edit `.env.local` and fill in your API keys:
 ```env
 DEEPSEEK_API_KEY=sk-your-deepseek-key-here    # https://platform.deepseek.com/api_keys
 QWEN_API_KEY=sk-your-qwen-key-here            # https://dashscope.console.aliyun.com/apiKey
-PERPLEXITY_API_KEY=pplx-your-perplexity-key   # https://www.perplexity.ai/settings/api
+PERPLEXITY_API_KEY=pplx-your-perplexity-key   # https://perplexity.ai/settings/api
 ```
 
 > 💡 **All three are optional.** The app degrades gracefully:
@@ -86,10 +86,10 @@ Open [http://localhost:3000](http://localhost:3000).
 ## 📖 Usage
 
 ### Basic Chat
-Type your message in the terminal input and press **Enter**. The AI responds with cosmic flair.
+Type your message in the terminal input and press **Enter**. The system responds with cosmic flair.
 
 ### Web Search
-Click the **🔍 magnifying glass** icon (turns cyan when active), then type your query. The AI searches the web in real-time via Perplexity and returns cited results.
+Click the **🔍 magnifying glass** icon (turns cyan when active), then type your query. Searches the web in real-time via Perplexity and returns cited results.
 
 ### Model Indicator
 The header shows which model is currently active:
